@@ -19,3 +19,12 @@ This repository contains the connected Part A/B/C deliverables for the simulated
 - `ai_log.md`: AI drafting and validation log
 
 All data are simulated for this exercise and do not describe real Zepto sales.
+
+## Rebuild the binary deliverables
+
+The SQLite database and Excel workbook can be recreated from the committed source files:
+- `python generate_data.py` creates `zepto_festive.db`.
+- Install the workbook dependency with `python -m pip install openpyxl`.
+- `python generate_workbook.py` creates `stocking_risk_review.xlsx`.
+
+A GitHub Actions workflow is included at `.github/workflows/build-deliverables.yml`. To generate and commit both binary files directly into this repository, open the **Actions** tab, select **Build database and Excel deliverables**, and click **Run workflow** on the `main` branch. The workflow commits the generated `.db` and `.xlsx` files back to the repository.
