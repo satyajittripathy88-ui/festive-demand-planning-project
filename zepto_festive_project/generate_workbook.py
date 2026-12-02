@@ -1,3 +1,4 @@
+# Rebuilds the Excel review workbook from the committed CSV exports.
 from pathlib import Path
 import csv
 import sqlite3
